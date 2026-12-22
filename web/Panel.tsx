@@ -10,7 +10,8 @@ import { buildGraph, type GraphView, HEALTH_COLOR, HEALTH_LABEL, type Ref } from
 import Columns from "./Columns.tsx";
 import Contexts, { type Picked } from "./Contexts.tsx";
 import Detail from "./Detail.tsx";
-import Graph, { type Layout, LAYOUTS } from "./Graph.tsx";
+import Graph from "./Graph.tsx";
+import { type Layout, LAYOUTS } from "./graph-forces.ts";
 import Side from "./Side.tsx";
 
 type View = "columns" | GraphView;
